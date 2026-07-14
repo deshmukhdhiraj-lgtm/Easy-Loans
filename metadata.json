@@ -1,0 +1,6 @@
+{
+  "name": "Easy Loans",
+  "description": "India's Best Home Loan Provider - Secure, digital, and lightning-fast home loan financing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
